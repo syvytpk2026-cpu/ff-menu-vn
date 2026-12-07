@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/panel"
+    android:orientation="vertical"
+    android:background="#DD101820"
+    android:padding="16dp"
+    android:visibility="gone"
+    android:layout_width="260dp"
+    android:layout_height="wrap_content">
+
+    <TextView android:text="FF MENU VN" android:textColor="#FFD54F"
+        android:textStyle="bold" android:textSize="18sp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+    <Switch android:id="@+id/swHead" android:text="Auto Gim Dau" android:textColor="#fff" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Switch android:id="@+id/swHS"   android:text="Ban Headshot" android:textColor="#fff" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Switch android:id="@+id/swDrag" android:text="Keo tam = Head / Tha = Than" android:textColor="#fff" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Switch android:id="@+id/swWall" android:text="Xuyen Tuong" android:textColor="#fff" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Switch android:id="@+id/swFly"  android:text="Bay + Auto Kill" android:textColor="#fff" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Switch android:id="@+id/swEsp"  android:text="Dinh Vi Dich" android:textColor="#fff" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Switch android:id="@+id/swSafe" android:text="Safe Mode (Chong Ban)" android:textColor="#66EE66" android:checked="true" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>
